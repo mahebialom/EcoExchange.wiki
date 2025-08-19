@@ -1,4 +1,4 @@
-# # User Stories for E-commerce Platform
+# User Stories for E-commerce Platform
 
 ## I. User Registration and Account Creation
 

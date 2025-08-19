@@ -19,3 +19,8 @@ money from items they no longer need. By facilitating the reuse and recycling of
 Exchange also contributes to reducing waste and promoting environmental sustainability.
 [[images/spider.png]]
 [[images/usecase.png]]
+
+## 1.2 Intended Audience 
+The intended audience for Eco Exchange includes the development team, quality assurance 
+team, documentation team, legal team, and other stakeholders. Each group will utilize this 
+document to gain insight into the platform's features, requirements, and specifications. 

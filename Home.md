@@ -18,3 +18,4 @@ platform, students can find quality second-hand products at lower costs, and sel
 money from items they no longer need. By facilitating the reuse and recycling of goods, Eco
 Exchange also contributes to reducing waste and promoting environmental sustainability.
 [[images/spider.png]]
+[[images/usecase.png]]

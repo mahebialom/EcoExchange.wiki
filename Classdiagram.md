@@ -1,1 +1,1 @@
-[[File:classdiagram.png|thumb|Class Diagram]]
+[[images/classdiagram.png]]

@@ -17,3 +17,4 @@ marketplace, fostering an environment of sustainability and affordability. Throu
 platform, students can find quality second-hand products at lower costs, and sellers can earn
 money from items they no longer need. By facilitating the reuse and recycling of goods, Eco
 Exchange also contributes to reducing waste and promoting environmental sustainability.
+[[images/spider.png]]

@@ -2,7 +2,7 @@
 Welcome to the EcoExchange wiki!
 
 # Team Members
-\- Sagor Purkayastha
+- Sagor Purkayastha
 - Md. Mahebi Alom Dipu
 - Md. Tarikul Islam
 - Manex Phring Sangma
@@ -36,11 +36,11 @@ intended audiences.
 ## 1.4 Product Scope
 Eco Exchange offers a wide range of features that simplify the buying and selling process for
 students within a secure and sustainable online platform:
-- For Sellers: Sellers can easily list their second-hand items with descriptions, photos,
+- **For Sellers:** Sellers can easily list their second-hand items with descriptions, photos,
 and prices to attract potential buyers. They can manage listings by editing or deleting
 them as needed. After transactions, sellers can receive ratings and reviews, which help
 build trust within the platform.
-- For Buyers: Buyers can search for items using keywords and filter results based on
+- **For Buyers:** Buyers can search for items using keywords and filter results based on
 categories, prices, and conditions. They have access to detailed item descriptions and
 seller profiles to make informed decisions. Additionally, buyers can communicate with
 sellers through a secure messaging system to discuss items or negotiate prices.
